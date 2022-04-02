@@ -20,7 +20,7 @@ Isto samo prekopirati
 ### About you 
 E tu sam ja mislila spojiti cijeli onaj upitnik koji nam je u Casa Nostri bio na četiri različita activityja (AboutYou, FindApartmentRoomate, OnlyRoomate, ApartmentAndRoomate)
 
-Jedino možda izdvojiti ime, datum rođenja, spol i fakultet u zasebni fragment između (+ možemo dodati upload profilne slike, opis), znači ovako nešto:
+Jedino možda izdvojiti ime, datum rođenja, spol i fakultet u zasebni fragment između (+ možemo dodati upload profilne slike i opis), znači ovako nešto:
 * RegistrationFragment: korisničko ime, email, zaporka, ponovni unos zaporke
 * AboutYouFragment: ime, datum rođenja, spol, fakultet, profilna slika, opis
 * neki novi fragment, npr. RoomateFormFragment: ostatak upitnika
