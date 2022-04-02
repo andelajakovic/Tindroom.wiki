@@ -17,7 +17,16 @@ NavDirections action = WelcomeFragmentDirections.actionWelcomeFragmentToRegistra
 Navigation.findNavController(view).navigate(action); 
 ```
 
-Action još u zagradi može imati argumente koji se proslijeđuju
+   * Action još u zagradi može imati argumente koji se proslijeđuju
+
+* ova dva argumenta se dodaju u _action_ ako se neki _destination_ želi izbrisati iz backstacka nakon te akcije:
+
+```java 
+app:popUpTo="@id/navigation_prelogin"
+app:popUpToInclusive="true"
+ ```
+
+
 
 ## Struktura
 Postoje samo dva activityja koji se ponašaju kao hostovi za fragmente:
