@@ -52,13 +52,23 @@ Material Components: https://material.io/components?platform=android
 Material Color Tool: https://material.io/resources/color/#!/?view.left=0&view.right=0
 
 ## 2. Web API
-[@andelajakovic](https://github.com/andelajakovic) - PhpMyAdmin baza podataka
+[@andelajakovic](https://github.com/andelajakovic) 
 
-[@ivolarevic](https://github.com/ivolarevic) - HttpURLConnection
+PhpMyAdmin baza podataka + HttpURLConnection ili OkHttp kao Sandi
 
-Raspitati se za hostanje
+ILI
+
+ASP.NET Core Web API + Retrofit2 (raspitati se za hostanje)
+
+https://medium.com/geekculture/a-complete-tutorial-to-connect-android-with-asp-net-core-web-api-db5e439204d7
+
+ILI
+
+Prilikom otvaranja aplikacije, svi podaci iz remote baze (Firebase) se preslikaju u lokalnu bazu (SQLite)
 
 ## 3. Lokacija i notifikacije
+[@ajan9](https://github.com/ajan9) [@ivolarevic](https://github.com/ivolarevic)
+
 Mislim da Firebase ima dobru podršku za ovakve stvari ("live" podatke) pa možda nebi bilo loše dio backenda pustiti na Firebaseu
 
 ## 4. Konzultacije
@@ -68,3 +78,5 @@ Ovisi što Sandi kaže na konzultacijama
 
 ## 6. Dodatno: Slikanje i slanje slika unutar chata
 Ako želite možemo i to ako budemo imale vremena
+
+(općenito obogatiti chat)
