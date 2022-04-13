@@ -79,6 +79,8 @@ https://www.geeksforgeeks.org/how-to-post-data-to-api-using-retrofit-in-android/
 
 https://www.section.io/engineering-education/making-api-requests-using-retrofit-android/
 
+https://guides.codepath.com/android/consuming-apis-with-retrofit#form-data - detaljnije naredbe objasnjenje
+
 ## 3. Lokacija i notifikacije
 [@ajan9](https://github.com/ajan9) [@ivolarevic](https://github.com/ivolarevic)
 
