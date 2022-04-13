@@ -81,6 +81,8 @@ https://www.section.io/engineering-education/making-api-requests-using-retrofit-
 
 https://guides.codepath.com/android/consuming-apis-with-retrofit#form-data - detaljnije naredbe objasnjenje
 
+https://www.journaldev.com/13639/retrofit-android-example-tutorial
+
 ## 3. Lokacija i notifikacije
 [@ajan9](https://github.com/ajan9) [@ivolarevic](https://github.com/ivolarevic)
 
