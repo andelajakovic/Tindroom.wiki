@@ -66,14 +66,14 @@ ILI
 Prilikom otvaranja aplikacije, svi podaci iz remote baze (Firebase) se preslikaju u lokalnu bazu (SQLite)
 
 ### Web API host linkovi:
-[my json](https://my-json-server.typicode.com/)
-[heroku](https://www.heroku.com/)
-[json-placeholder](https://jsonplaceholder.typicode.com/)
-[reqres](https://reqres.in/)
+https://my-json-server.typicode.com/
+https://www.heroku.com/
+https://jsonplaceholder.typicode.com/
+https://reqres.in/
 
 ### Retrofit tutoriali:
-[Tutorial 1](https://www.geeksforgeeks.org/how-to-post-data-to-api-using-retrofit-in-android/)
-[Tutorial 2](https://www.section.io/engineering-education/making-api-requests-using-retrofit-android/)
+https://www.geeksforgeeks.org/how-to-post-data-to-api-using-retrofit-in-android/
+https://www.section.io/engineering-education/making-api-requests-using-retrofit-android/
 ## 3. Lokacija i notifikacije
 [@ajan9](https://github.com/ajan9) [@ivolarevic](https://github.com/ivolarevic)
 
