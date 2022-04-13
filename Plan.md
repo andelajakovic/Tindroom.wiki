@@ -67,13 +67,18 @@ Prilikom otvaranja aplikacije, svi podaci iz remote baze (Firebase) se preslikaj
 
 ### Web API host linkovi:
 https://my-json-server.typicode.com/
+
 https://www.heroku.com/
+
 https://jsonplaceholder.typicode.com/
+
 https://reqres.in/
 
 ### Retrofit tutoriali:
 https://www.geeksforgeeks.org/how-to-post-data-to-api-using-retrofit-in-android/
+
 https://www.section.io/engineering-education/making-api-requests-using-retrofit-android/
+
 ## 3. Lokacija i notifikacije
 [@ajan9](https://github.com/ajan9) [@ivolarevic](https://github.com/ivolarevic)
 
