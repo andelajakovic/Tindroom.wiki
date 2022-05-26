@@ -36,16 +36,18 @@ Postoje samo dva activityja koji se ponašaju kao hostovi za fragmente:
    * nav graph: navigation_postlogin
 
 ### Analogija:
-| Tindroom             | Casa Nostra                                                         |
-|----------------------|---------------------------------------------------------------------|
-| WelcomeFragment      | MainActivity                                                        |
-| LoginFragment        | Login                                                               |
-| RegistrationFragment | Register                                                            |
-| AboutYouFragment     | AboutYou + FindApartmentRoomate + OnlyRoomate + ApartmentAndRoomate |
-| MyProfileFragment    | MyProfileFragment                                                   |
-| ChatFragment         | ChatFragment                                                        |
-| SwipeFragment        | SwipeFragment                                                       |
-| MessageFragment      | MessagesFragment                                                    |
+| Tindroom             | Casa Nostra                                               |
+|----------------------|-----------------------------------------------------------|
+| SplashFragment       | -                                                         |
+| WelcomeFragment      | MainActivity                                              |
+| LoginFragment        | Login                                                     |
+| RegistrationFragment | Register                                                  |
+| AboutYouFragment     | AboutYou                                                  |
+| RoomateFormFragment  | FindApartmentRoomate + OnlyRoomate + ApartmentAndRoomate  |
+| MyProfileFragment    | MyProfileFragment                                         |
+| SwipeFragment        | SwipeFragment                                             |
+| MatchFragment        | ChatFragment                                              |
+| ChatFragment         | MessagesFragment                                          |
 
 ## Fragment
 Tu ću vam pisati neke razlike koje se sjetim u odnosu na activityje (s obzirom da sve što smo prije radile u activityjima, sad radimo u fragmentima)
