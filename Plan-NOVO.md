@@ -73,7 +73,7 @@ Dodati placeholder kad nema više korisnika za swipeanje
 
 DODATNO (kad sve ostalo završimo): Lokacija, recenzije
 
-### MatchList
+### MatchFragment
 Lista svih poruka
 
 Search po imenu (novo - nije teško za implementirati, a znam da će Sandi tražiti neku vrstu search-a)
