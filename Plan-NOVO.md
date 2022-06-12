@@ -51,13 +51,10 @@ Ime
 
 Fakultet
 
-Uredi profil (opis, fakultet, datum rođenja...)
-
-Uredi preference 
+Uredi profil (opis, fakultet, datum rođenja, preference, izbriši račun...)
 
 Odjava
 
-Izbriši račun
 
 ### Swipe
 Slika
